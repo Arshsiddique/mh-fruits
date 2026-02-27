@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="M.H. Fruits & Vegetables Supplier – Fresh Kashmir apples, seasonal fruits, and vegetables with free home delivery in Kosambi, Uttar Pradesh." />
+  <title>M.H. Fruits & Vegetables Supplier | Sakadha, Murtganj, Kosambi</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div id="preloader">
+  <div class="preloader-logo">
+    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="50" cy="50" r="48" fill="#2d7a3a"/>
+      <circle cx="50" cy="50" r="42" fill="none" stroke="#4caf50" stroke-width="2"/>
+      <text x="50" y="58" font-family="Georgia,serif" font-size="34" font-weight="900" fill="white" text-anchor="middle" dominant-baseline="middle"><tspan fill="white">M</tspan><tspan fill="#f9ca24">H</tspan></text>
+    </svg>
+    <p style="color:#2d7a3a;font-weight:700;margin-top:10px;font-family:'Nunito',sans-serif;">Loading...</p>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand" href="#home">
+      <svg width="48" height="48" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="50" cy="50" r="48" fill="#2d7a3a"/>
+        <circle cx="50" cy="50" r="42" fill="none" stroke="#4caf50" stroke-width="2.5"/>
+        <text x="50" y="58" font-family="Georgia,serif" font-size="34" font-weight="900" fill="white" text-anchor="middle" dominant-baseline="middle"><tspan fill="white">M</tspan><tspan fill="#f9ca24">H</tspan></text>
+      </svg>
+      <div>
+        <div class="brand-name">M.H. Fruits</div>
+        <div class="brand-tagline">&amp; Vegetables Supplier</div>
+      </div>
+    </a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <i class="bi bi-list fs-2 text-success"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-center gap-1">
+        <li class="nav-item"><a class="nav-link" href="#home"    data-en="Home"     data-hi="होम">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#products" data-en="Products" data-hi="उत्पाद">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="#gallery"  data-en="Gallery"  data-hi="गैलरी">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about"    data-en="About"    data-hi="हमारे बारे में">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact"  data-en="Contact"  data-hi="संपर्क">Contact</a></li>
+        <li class="nav-item ms-2">
+          <button class="lang-toggle" id="langBtn" onclick="toggleLanguage()">
+            <i class="bi bi-translate"></i> <span id="langLabel">हिंदी</span>
+          </button>
+        </li>
+        <li class="nav-item ms-1">
+          <a class="nav-link btn-whatsapp" href="https://wa.me/917738684112" target="_blank">
+            <i class="bi bi-whatsapp"></i> <span data-en="WhatsApp" data-hi="व्हाट्सएप">WhatsApp</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero-section" id="home">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <div class="hero-badge" data-en="🌿 100% Fresh &amp; Natural" data-hi="🌿 100% ताज़ा और प्राकृतिक">🌿 100% Fresh &amp; Natural</div>
+        <h1 class="hero-title">
+          <span data-en="Fresh <em>Fruits</em> &amp; Vegetables Delivered to Your Door" data-hi="ताज़े <em>फल</em> और सब्ज़ियाँ आपके दरवाज़े तक">
+            Fresh <em>Fruits</em> &amp; Vegetables<br/>Delivered to Your Door
+          </span>
+        </h1>
+        <p class="hero-subtitle mt-3"
+           data-en="Premium Kashmir apples, fresh guavas, and seasonal vegetables — sourced directly from farms and delivered to your home. Free home delivery available across Kosambi, Uttar Pradesh."
+           data-hi="प्रीमियम कश्मीर सेब, ताज़े अमरूद और मौसमी सब्ज़ियाँ — सीधे खेतों से आपके घर तक पहुँचाई जाती हैं। कौशांबी, उत्तर प्रदेश में मुफ़्त होम डिलीवरी उपलब्ध।">
+          Premium Kashmir apples, fresh guavas, and seasonal vegetables — sourced directly from farms and delivered to your home. Free home delivery available across Kosambi, Uttar Pradesh.
+        </p>
+        <div class="hero-buttons d-flex flex-wrap gap-3 mt-4">
+          <a href="#products" class="btn-primary-custom">
+            <i class="bi bi-basket2-fill"></i>
+            <span data-en="View Our Products" data-hi="हमारे उत्पाद देखें">View Our Products</span>
+          </a>
+          <a href="https://wa.me/917738684112" class="btn-outline-custom" target="_blank">
+            <i class="bi bi-whatsapp"></i>
+            <span data-en="Order Now" data-hi="अभी ऑर्डर करें">Order Now</span>
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="stat-number" data-count="5" data-suffix="+">5+</div>
+            <div class="stat-label" data-en="Years Experience" data-hi="वर्षों का अनुभव">Years Experience</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" data-count="500" data-suffix="+">500+</div>
+            <div class="stat-label" data-en="Happy Customers" data-hi="संतुष्ट ग्राहक">Happy Customers</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" data-count="20" data-suffix="+">20+</div>
+            <div class="stat-label" data-en="Fruit Varieties" data-hi="फलों की किस्में">Fruit Varieties</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="hero-image-wrapper">
+          <img src="images/img4.jpg" alt="Fresh Kashmir Apples" />
+          <div class="hero-floating-badge badge-delivery">
+            <i class="bi bi-truck text-success fs-5"></i>
+            <div>
+              <div style="font-size:0.7rem;color:#666;" data-en="FREE" data-hi="मुफ़्त">FREE</div>
+              <div style="color:#2d7a3a;" data-en="Home Delivery" data-hi="होम डिलीवरी">Home Delivery</div>
+            </div>
+          </div>
+          <div class="hero-floating-badge badge-fresh">
+            <i class="bi bi-star-fill text-warning fs-5"></i>
+            <div>
+              <div style="font-size:0.7rem;color:#666;">100%</div>
+              <div style="color:#e67e22;" data-en="Fresh Quality" data-hi="ताज़ा गुणवत्ता">Fresh Quality</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products-section" id="products">
+  <div class="container">
+    <div class="row justify-content-center mb-5">
+      <div class="col-lg-7 text-center fade-up">
+        <div class="section-badge" data-en="Our Products" data-hi="हमारे उत्पाद">Our Products</div>
+        <h2 class="section-title"><span data-en="Our Fresh <b>Products</b>" data-hi="हमारे ताज़े <b>उत्पाद</b>">Our Fresh <b>Products</b></span></h2>
+        <div class="title-line mx-auto"></div>
+        <p class="section-subtitle mt-3"
+           data-en="Sourced directly from farms and orchards, our products are guaranteed to be fresh — delivered at the best prices."
+           data-hi="खेतों और बगीचों से सीधे लाए गए, हमारे उत्पाद ताज़े रहने की गारंटी के साथ — सर्वोत्तम मूल्य पर पहुँचाए जाते हैं।">
+          Sourced directly from farms and orchards, our products are guaranteed to be fresh — delivered at the best prices.
+        </p>
+      </div>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6 fade-up">
+        <div class="product-card">
+          <div style="overflow:hidden;"><img src="images/img6.jpg" class="product-card-img" alt="Premium Red Kashmir Apple"/></div>
+          <div class="product-card-body">
+            <div class="product-tag" data-en="🍎 Premium Grade" data-hi="🍎 प्रीमियम ग्रेड">🍎 Premium Grade</div>
+            <div class="product-name" data-en="Kashmir Red Apple" data-hi="कश्मीर लाल सेब">Kashmir Red Apple</div>
+            <p class="product-desc"
+               data-en="Premium quality red apples individually stickered and carefully packed from Kashmir orchards. Naturally sweet, crisp, and full of flavour."
+               data-hi="कश्मीर के बगीचों से अलग-अलग स्टिकर लगाकर सावधानी से पैक किए गए प्रीमियम गुणवत्ता के लाल सेब। प्राकृतिक रूप से मीठे, कुरकुरे और स्वाद से भरपूर।">
+              Premium quality red apples individually stickered and carefully packed from Kashmir orchards. Naturally sweet, crisp, and full of flavour.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6 fade-up">
+        <div class="product-card">
+          <div style="overflow:hidden;"><img src="images/img5.jpg" class="product-card-img" alt="Fresh Green Apple"/></div>
+          <div class="product-card-body">
+            <div class="product-tag" data-en="🍏 Seasonal" data-hi="🍏 मौसमी">🍏 Seasonal</div>
+            <div class="product-name" data-en="Green Apple" data-hi="हरा सेब">Green Apple</div>
+            <p class="product-desc"
+               data-en="Fresh, crisp green apples harvested directly from the orchard. Rich in nutrients and a healthy choice for the entire family."
+               data-hi="बगीचे से सीधे तोड़े गए ताज़े, कुरकुरे हरे सेब। पोषक तत्वों से भरपूर और पूरे परिवार के लिए एक स्वस्थ विकल्प।">
+              Fresh, crisp green apples harvested directly from the orchard. Rich in nutrients and a healthy choice for the entire family.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6 fade-up">
+        <div class="product-card">
+          <div style="overflow:hidden;"><img src="images/img10.jpg" class="product-card-img" alt="Fresh Guava"/></div>
+          <div class="product-card-body">
+            <div class="product-tag" data-en="🍈 Fresh Fruit" data-hi="🍈 ताज़ा फल">🍈 Fresh Fruit</div>
+            <div class="product-name" data-en="Fresh Guava (Amrood)" data-hi="ताज़ा अमरूद">Fresh Guava (Amrood)</div>
+            <p class="product-desc"
+               data-en="Large, sweet guavas packed in fresh leaf-lined boxes. Naturally grown, high in Vitamin C, and delivered fresh to your doorstep."
+               data-hi="ताज़ी पत्तियों से पंक्तिबद्ध डिब्बों में पैक किए गए बड़े, मीठे अमरूद। प्राकृतिक रूप से उगाए गए, विटामिन सी से भरपूर और ताज़े आपके दरवाज़े तक पहुँचाए जाते हैं।">
+              Large, sweet guavas packed in fresh leaf-lined boxes. Naturally grown, high in Vitamin C, and delivered fresh to your doorstep.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6 fade-up">
+        <div class="product-card">
+          <div style="overflow:hidden;"><img src="images/img9.jpg" class="product-card-img" alt="Mixed Apple Box"/></div>
+          <div class="product-card-body">
+            <div class="product-tag" data-en="🍎 Assorted" data-hi="🍎 मिश्रित">🍎 Assorted</div>
+            <div class="product-name" data-en="Mixed Apple Box" data-hi="मिश्रित सेब का डिब्बा">Mixed Apple Box</div>
+            <p class="product-desc"
+               data-en="A box of assorted fresh apples available in various sizes. Ideal for families and available in both retail and wholesale quantities."
+               data-hi="विभिन्न आकारों में उपलब्ध ताज़े सेबों का एक मिश्रित डिब्बा। परिवारों के लिए आदर्श और खुदरा तथा थोक दोनों मात्राओं में उपलब्ध।">
+              A box of assorted fresh apples available in various sizes. Ideal for families and available in both retail and wholesale quantities.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6 fade-up">
+        <div class="product-card">
+          <div style="overflow:hidden;"><img src="images/img13.jpg" class="product-card-img" alt="Kashmir Apple Bulk Box"/></div>
+          <div class="product-card-body">
+            <div class="product-tag" data-en="📦 Wholesale" data-hi="📦 थोक">📦 Wholesale</div>
+            <div class="product-name" data-en="Kashmir Apple (Bulk)" data-hi="कश्मीर सेब (थोक)">Kashmir Apple (Bulk)</div>
+            <p class="product-desc"
+               data-en="Bulk apple boxes with proper straw packaging designed for retailers and wholesalers. Freshness is maintained throughout transport."
+               data-hi="खुदरा विक्रेताओं और थोक विक्रेताओं के लिए उचित पुआल पैकेजिंग के साथ थोक सेब के डिब्बे। परिवहन के दौरान ताज़गी बनाए रखी जाती है।">
+              Bulk apple boxes with proper straw packaging designed for retailers and wholesalers. Freshness is maintained throughout transport.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6 fade-up">
+        <div class="product-card">
+          <div style="overflow:hidden;"><img src="images/img7.jpg" class="product-card-img" alt="Seasonal Vegetables"/></div>
+          <div class="product-card-body">
+            <div class="product-tag" data-en="🥦 Vegetables" data-hi="🥦 सब्ज़ियाँ">🥦 Vegetables</div>
+            <div class="product-name" data-en="Seasonal Vegetables &amp; Paneer" data-hi="मौसमी सब्ज़ियाँ और पनीर">Seasonal Vegetables &amp; Paneer</div>
+            <p class="product-desc"
+               data-en="All types of fresh seasonal green vegetables, peas, and fresh paneer at competitive market prices. Free home delivery is included."
+               data-hi="प्रतिस्पर्धी बाज़ार मूल्य पर सभी प्रकार की ताज़ी मौसमी हरी सब्ज़ियाँ, मटर और ताज़ा पनीर। मुफ़्त होम डिलीवरी शामिल।">
+              All types of fresh seasonal green vegetables, peas, and fresh paneer at competitive market prices. Free home delivery is included.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery-section" id="gallery">
+  <div class="container">
+    <div class="row justify-content-center mb-5">
+      <div class="col-lg-7 text-center fade-up">
+        <div class="section-badge" data-en="Photo Gallery" data-hi="फोटो गैलरी">Photo Gallery</div>
+        <h2 class="section-title"><span data-en="From the <b>Farm</b> to Your Home" data-hi="खेत से <b>आपके घर</b> तक">From the <b>Farm</b> to Your Home</span></h2>
+        <div class="title-line mx-auto"></div>
+        <p class="section-subtitle mt-3"
+           data-en="A glimpse of our entire process — from hand-picking in the orchard to careful packaging and final delivery."
+           data-hi="हमारी पूरी प्रक्रिया की एक झलक — बगीचे में हाथ से चुनाई से लेकर सावधानीपूर्वक पैकेजिंग और अंतिम डिलीवरी तक।">
+          A glimpse of our entire process — from hand-picking in the orchard to careful packaging and final delivery.
+        </p>
+      </div>
+    </div>
+    <div class="fade-up">
+      <div id="mainCarousel" class="carousel slide main-carousel" data-bs-ride="false">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="0"  class="active"></button>
+          <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="1"></button>
+          <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="2"></button>
+          <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="3"></button>
+          <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="4"></button>
+          <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="5"></button>
+          <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="6"></button>
+          <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="7"></button>
+          <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="8"></button>
+          <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="9"></button>
+          <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="10"></button>
+          <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="11"></button>
+          <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="12"></button>
+        </div>
+        <div class="carousel-inner rounded-4 shadow">
+          <div class="carousel-item active">
+            <img src="images/img1.jpg" class="d-block w-100" alt="Kashmir Apple Orchard"/>
+            <div class="carousel-caption d-none d-md-block caption-box">
+              <h5 data-en="🌳 Kashmir Apple Orchard" data-hi="🌳 कश्मीर सेब का बगीचा">🌳 Kashmir Apple Orchard</h5>
+              <p data-en="Beautiful apple trees loaded with fresh, ripe fruit" data-hi="ताज़े, पके फलों से लदे सुंदर सेब के पेड़">Beautiful apple trees loaded with fresh, ripe fruit</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="images/img2.jpg" class="d-block w-100" alt="Apple Packing"/>
+            <div class="carousel-caption d-none d-md-block caption-box">
+              <h5 data-en="📦 Careful Packaging" data-hi="📦 सावधानीपूर्वक पैकेजिंग">📦 Careful Packaging</h5>
+              <p data-en="Each apple individually wrapped in newspaper for protection during transport" data-hi="परिवहन के दौरान सुरक्षा के लिए प्रत्येक सेब को अखबार में अलग-अलग लपेटा जाता है">Each apple individually wrapped in newspaper for protection during transport</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="images/img3.jpg" class="d-block w-100" alt="Bulk Apple Harvest"/>
+            <div class="carousel-caption d-none d-md-block caption-box">
+              <h5 data-en="🧺 Bulk Harvest &amp; Sorting" data-hi="🧺 थोक कटाई और छँटाई">🧺 Bulk Harvest &amp; Sorting</h5>
+              <p data-en="Fresh apples sorted by size and quality, then packed into crates at the orchard" data-hi="ताज़े सेबों को आकार और गुणवत्ता के अनुसार छाँटा जाता है, फिर बगीचे में क्रेट में पैक किया जाता है">Fresh apples sorted by size and quality, then packed into crates at the orchard</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="images/img4.jpg" class="d-block w-100" alt="Stickered Premium Apples"/>
+            <div class="carousel-caption d-none d-md-block caption-box">
+              <h5 data-en="⭐ Premium Stickered Apples" data-hi="⭐ प्रीमियम स्टिकर वाले सेब">⭐ Premium Stickered Apples</h5>
+              <p data-en="Top-grade apples individually labelled and stickered for quality assurance" data-hi="गुणवत्ता आश्वासन के लिए व्यक्तिगत रूप से लेबल और स्टिकर किए गए शीर्ष ग्रेड सेब">Top-grade apples individually labelled and stickered for quality assurance</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="images/img5.jpg" class="d-block w-100" alt="Fresh Green Apples"/>
+            <div class="carousel-caption d-none d-md-block caption-box">
+              <h5 data-en="🍏 Fresh Green Apples" data-hi="🍏 ताज़े हरे सेब">🍏 Fresh Green Apples</h5>
+              <p data-en="Crisp, nutritious green apple variety freshly packed in boxes" data-hi="डिब्बों में ताज़ी पैक की गई कुरकुरी, पोषक हरे सेब की किस्म">Crisp, nutritious green apple variety freshly packed in boxes</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="images/img6.jpg" class="d-block w-100" alt="Red Apple Box"/>
+            <div class="carousel-caption d-none d-md-block caption-box">
+              <h5 data-en="🍎 Premium Red Apple Box" data-hi="🍎 प्रीमियम लाल सेब का डिब्बा">🍎 Premium Red Apple Box</h5>
+              <p data-en="Neatly arranged premium red apples packed and ready for delivery" data-hi="डिलीवरी के लिए पैक और तैयार करीने से सजाए गए प्रीमियम लाल सेब">Neatly arranged premium red apples packed and ready for delivery</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="images/img7.jpg" class="d-block w-100" alt="Apple Boxes Ready"/>
+            <div class="carousel-caption d-none d-md-block caption-box">
+              <h5 data-en="📦 Ready for Dispatch" data-hi="📦 भेजने के लिए तैयार">📦 Ready for Dispatch</h5>
+              <p data-en="Kashmir apple boxes sealed and ready to be sent to customers" data-hi="कश्मीर सेब के डिब्बे सील और ग्राहकों को भेजने के लिए तैयार">Kashmir apple boxes sealed and ready to be sent to customers</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="images/img8.jpg" class="d-block w-100" alt="Hand-Picking Apples"/>
+            <div class="carousel-caption d-none d-md-block caption-box">
+              <h5 data-en="🧑‍🌾 Hand-Picked from the Tree" data-hi="🧑‍🌾 पेड़ से हाथ से चुने गए">🧑‍🌾 Hand-Picked from the Tree</h5>
+              <p data-en="Our workers carefully pick each apple directly from the tree to ensure freshness" data-hi="हमारे कर्मचारी ताज़गी सुनिश्चित करने के लिए सावधानी से सीधे पेड़ से प्रत्येक सेब चुनते हैं">Our workers carefully pick each apple directly from the tree to ensure freshness</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="images/img9.jpg" class="d-block w-100" alt="Open Apple Box"/>
+            <div class="carousel-caption d-none d-md-block caption-box">
+              <h5 data-en="🍎 Packed with Care" data-hi="🍎 सावधानी से पैक किया गया">🍎 Packed with Care</h5>
+              <p data-en="Every apple is checked and placed carefully for safe and damage-free delivery" data-hi="सुरक्षित और क्षति-मुक्त डिलीवरी के लिए प्रत्येक सेब की जाँच और सावधानी से व्यवस्था की गई है">Every apple is checked and placed carefully for safe and damage-free delivery</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="images/img10.jpg" class="d-block w-100" alt="Fresh Guava Box"/>
+            <div class="carousel-caption d-none d-md-block caption-box">
+              <h5 data-en="🍈 Fresh Guava (Amrood)" data-hi="🍈 ताज़ा अमरूद">🍈 Fresh Guava (Amrood)</h5>
+              <p data-en="Large, sweet guavas with fresh leaves, naturally grown without preservatives" data-hi="ताज़ी पत्तियों के साथ बड़े, मीठे अमरूद, बिना परिरक्षक के प्राकृतिक रूप से उगाए गए">Large, sweet guavas with fresh leaves, naturally grown without preservatives</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="images/img11.jpg" class="d-block w-100" alt="Guava Ready for Delivery"/>
+            <div class="carousel-caption d-none d-md-block caption-box">
+              <h5 data-en="🍈 Guava Ready for Delivery" data-hi="🍈 डिलीवरी के लिए तैयार अमरूद">🍈 Guava Ready for Delivery</h5>
+              <p data-en="Fresh guavas packed and ready to reach your home today" data-hi="ताज़े अमरूद पैक और आज आपके घर तक पहुँचने के लिए तैयार">Fresh guavas packed and ready to reach your home today</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="images/img12.jpg" class="d-block w-100" alt="Premium Guava Selection"/>
+            <div class="carousel-caption d-none d-md-block caption-box">
+              <h5 data-en="🍈 Premium Guava Selection" data-hi="🍈 प्रीमियम अमरूद का चयन">🍈 Premium Guava Selection</h5>
+              <p data-en="Carefully selected guavas for the best taste, size, and quality" data-hi="सर्वोत्तम स्वाद, आकार और गुणवत्ता के लिए सावधानीपूर्वक चयनित अमरूद">Carefully selected guavas for the best taste, size, and quality</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="images/img13.jpg" class="d-block w-100" alt="Quality Certified Apples"/>
+            <div class="carousel-caption d-none d-md-block caption-box">
+              <h5 data-en="⭐ Quality Certified Apples" data-hi="⭐ गुणवत्ता प्रमाणित सेब">⭐ Quality Certified Apples</h5>
+              <p data-en="Every apple labelled with quality certification stickers for verified premium grade" data-hi="सत्यापित प्रीमियम ग्रेड के लिए प्रत्येक सेब पर गुणवत्ता प्रमाणन स्टिकर">Every apple labelled with quality certification stickers for verified premium grade</p>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+      <!-- Thumbnails -->
+      <div class="thumb-carousel d-flex gap-2 flex-wrap mt-3 justify-content-center">
+        <div class="thumb-item"><img src="images/img1.jpg"  alt="Orchard"/></div>
+        <div class="thumb-item"><img src="images/img2.jpg"  alt="Packing"/></div>
+        <div class="thumb-item"><img src="images/img3.jpg"  alt="Harvest"/></div>
+        <div class="thumb-item"><img src="images/img4.jpg"  alt="Stickered"/></div>
+        <div class="thumb-item"><img src="images/img5.jpg"  alt="Green Apple"/></div>
+        <div class="thumb-item"><img src="images/img6.jpg"  alt="Red Box"/></div>
+        <div class="thumb-item"><img src="images/img7.jpg"  alt="Boxes Ready"/></div>
+        <div class="thumb-item"><img src="images/img8.jpg"  alt="Picking"/></div>
+        <div class="thumb-item"><img src="images/img9.jpg"  alt="Open Box"/></div>
+        <div class="thumb-item"><img src="images/img10.jpg" alt="Guava 1"/></div>
+        <div class="thumb-item"><img src="images/img11.jpg" alt="Guava 2"/></div>
+        <div class="thumb-item"><img src="images/img12.jpg" alt="Guava 3"/></div>
+        <div class="thumb-item"><img src="images/img13.jpg" alt="Quality"/></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features-section" id="features">
+  <div class="container">
+    <div class="row justify-content-center mb-5">
+      <div class="col-lg-7 text-center fade-up">
+        <div class="section-badge" data-en="Why Choose Us" data-hi="हमें क्यों चुनें">Why Choose Us</div>
+        <h2 class="section-title"><span data-en="What Makes Us <b>Different</b>" data-hi="हम क्यों हैं <b>खास</b>">What Makes Us <b>Different</b></span></h2>
+        <div class="title-line mx-auto"></div>
+      </div>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-3 col-md-6 fade-up">
+        <div class="feature-card">
+          <div class="feature-icon"><span>🌿</span></div>
+          <div class="feature-title" data-en="100% Fresh" data-hi="100% ताज़ा">100% Fresh</div>
+          <p class="feature-text"
+             data-en="All products are sourced directly from farms and orchards. No chemicals, no preservatives — only pure, natural freshness guaranteed."
+             data-hi="सभी उत्पाद सीधे खेतों और बगीचों से लाए जाते हैं। कोई रसायन नहीं, कोई परिरक्षक नहीं — केवल शुद्ध, प्राकृतिक ताज़गी की गारंटी।">
+            All products are sourced directly from farms and orchards. No chemicals, no preservatives — only pure, natural freshness guaranteed.
+          </p>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6 fade-up">
+        <div class="feature-card">
+          <div class="feature-icon"><span>🚚</span></div>
+          <div class="feature-title" data-en="Free Home Delivery" data-hi="मुफ़्त होम डिलीवरी">Free Home Delivery</div>
+          <p class="feature-text"
+             data-en="We offer free home delivery across Kosambi, UP. Simply place your order by phone or WhatsApp and we will bring it straight to you."
+             data-hi="हम कौशांबी, उत्तर प्रदेश में मुफ़्त होम डिलीवरी प्रदान करते हैं। बस फोन या व्हाट्सएप पर ऑर्डर करें और हम इसे सीधे आप तक पहुँचाएँगे।">
+            We offer free home delivery across Kosambi, UP. Simply place your order by phone or WhatsApp and we will bring it straight to you.
+          </p>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6 fade-up">
+        <div class="feature-card">
+          <div class="feature-icon"><span>💰</span></div>
+          <div class="feature-title" data-en="Best Prices" data-hi="सर्वोत्तम मूल्य">Best Prices</div>
+          <p class="feature-text"
+             data-en="We offer competitive rates without compromising on quality. Special wholesale pricing is available for bulk orders and retailers."
+             data-hi="हम गुणवत्ता से समझौता किए बिना प्रतिस्पर्धी दरें प्रदान करते हैं। थोक ऑर्डर और खुदरा विक्रेताओं के लिए विशेष थोक मूल्य उपलब्ध है।">
+            We offer competitive rates without compromising on quality. Special wholesale pricing is available for bulk orders and retailers.
+          </p>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6 fade-up">
+        <div class="feature-card">
+          <div class="feature-icon"><span>📱</span></div>
+          <div class="feature-title" data-en="Easy Ordering" data-hi="आसान ऑर्डरिंग">Easy Ordering</div>
+          <p class="feature-text"
+             data-en="Order effortlessly via phone call or WhatsApp message. No complicated process — just contact us and your order will arrive at your door."
+             data-hi="फोन कॉल या व्हाट्सएप संदेश के ज़रिए आसानी से ऑर्डर करें। कोई जटिल प्रक्रिया नहीं — बस हमसे संपर्क करें और आपका ऑर्डर आपके दरवाज़े पर पहुँच जाएगा।">
+            Order effortlessly via phone call or WhatsApp message. No complicated process — just contact us and your order will arrive at your door.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about-section" id="about">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6 fade-left">
+        <div class="about-image-wrapper">
+          <img src="images/img3.jpg" alt="Our Team Sorting Fresh Apples"/>
+          <div class="about-float-card">
+            <div class="about-float-number">✓</div>
+            <div class="about-float-text" data-en="Licensed Business<br/>UP-46-0010474" data-hi="लाइसेंस प्राप्त व्यवसाय<br/>UP-46-0010474">Licensed Business<br/>UP-46-0010474</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6 fade-right">
+        <div class="section-badge" data-en="About Us" data-hi="हमारे बारे में">About Us</div>
+        <h2 class="section-title"><span data-en="Trusted <b>Fruit Supplier</b> in Kosambi" data-hi="कौशांबी में विश्वसनीय <b>फल आपूर्तिकर्ता</b>">Trusted <b>Fruit Supplier</b> in Kosambi</span></h2>
+        <div class="title-line"></div>
+        <p class="section-subtitle mt-3"
+           data-en="M.H. Fruits &amp; Vegetables Supplier is a licensed and trusted business based in Sakadha, Murtganj, Kosambi, Uttar Pradesh. We have been serving our community with fresh, high-quality produce for over 5 years. Our mission is simple — deliver the freshest products at fair prices with the convenience of free home delivery."
+           data-hi="M.H. Fruits &amp; Vegetables Supplier सकाढ़ा, मूरतगंज, कौशांबी, उत्तर प्रदेश में स्थित एक लाइसेंस प्राप्त और विश्वसनीय व्यवसाय है। हम 5 से अधिक वर्षों से अपने समुदाय को ताज़े, उच्च गुणवत्ता वाले उत्पादों के साथ सेवा प्रदान कर रहे हैं। हमारा मिशन सरल है — मुफ़्त होम डिलीवरी की सुविधा के साथ उचित मूल्य पर सबसे ताज़े उत्पाद पहुँचाना।">
+          M.H. Fruits &amp; Vegetables Supplier is a licensed and trusted business based in Sakadha, Murtganj, Kosambi, Uttar Pradesh. We have been serving our community with fresh, high-quality produce for over 5 years. Our mission is simple — deliver the freshest products at fair prices with the convenience of free home delivery.
+        </p>
+        <div class="mt-4">
+          <div class="check-item">
+            <div class="check-icon">✓</div>
+            <div class="check-text"
+                 data-en="<strong>Direct from Kashmir orchards</strong> — Premium grade apples, hand-picked and freshly transported."
+                 data-hi="<strong>कश्मीर के बगीचों से सीधे</strong> — प्रीमियम ग्रेड सेब, हाथ से चुने गए और ताज़े परिवहन किए गए।">
+              <strong>Direct from Kashmir orchards</strong> — Premium grade apples, hand-picked and freshly transported.
+            </div>
+          </div>
+          <div class="check-item">
+            <div class="check-icon">✓</div>
+            <div class="check-text"
+                 data-en="<strong>Seasonal fruits and vegetables</strong> — We stock the best and freshest produce each season has to offer."
+                 data-hi="<strong>मौसमी फल और सब्ज़ियाँ</strong> — हम प्रत्येक मौसम में सर्वोत्तम और ताज़े उत्पाद रखते हैं।">
+              <strong>Seasonal fruits and vegetables</strong> — We stock the best and freshest produce each season has to offer.
+            </div>
+          </div>
+          <div class="check-item">
+            <div class="check-icon">✓</div>
+            <div class="check-text"
+                 data-en="<strong>Fresh paneer available</strong> — Homemade paneer at the most competitive market rates."
+                 data-hi="<strong>ताज़ा पनीर उपलब्ध</strong> — सबसे प्रतिस्पर्धी बाज़ार दरों पर घर का बना पनीर।">
+              <strong>Fresh paneer available</strong> — Homemade paneer at the most competitive market rates.
+            </div>
+          </div>
+          <div class="check-item">
+            <div class="check-icon">✓</div>
+            <div class="check-text"
+                 data-en="<strong>Free home delivery</strong> — Order by phone or WhatsApp; we deliver directly to your doorstep."
+                 data-hi="<strong>मुफ़्त होम डिलीवरी</strong> — फोन या व्हाट्सएप पर ऑर्डर करें; हम सीधे आपके दरवाज़े तक पहुँचाते हैं।">
+              <strong>Free home delivery</strong> — Order by phone or WhatsApp; we deliver directly to your doorstep.
+            </div>
+          </div>
+          <div class="check-item">
+            <div class="check-icon">✓</div>
+            <div class="check-text"
+                 data-en="<strong>Wholesale orders welcome</strong> — Special pricing available for retailers and bulk buyers."
+                 data-hi="<strong>थोक ऑर्डर का स्वागत है</strong> — खुदरा विक्रेताओं और थोक खरीदारों के लिए विशेष मूल्य उपलब्ध।">
+              <strong>Wholesale orders welcome</strong> — Special pricing available for retailers and bulk buyers.
+            </div>
+          </div>
+        </div>
+        <a href="https://wa.me/917738684112" class="btn-primary-custom mt-4 d-inline-flex" target="_blank">
+          <i class="bi bi-whatsapp"></i>
+          <span data-en="Order on WhatsApp Now" data-hi="अभी व्हाट्सएप पर ऑर्डर करें">Order on WhatsApp Now</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+  <div class="container">
+    <div class="row justify-content-center mb-5">
+      <div class="col-lg-7 text-center fade-up">
+        <div class="section-badge" data-en="Contact Us" data-hi="संपर्क करें">Contact Us</div>
+        <h2 class="section-title"><span data-en="Get in <b>Touch</b> with Us" data-hi="हमसे <b>संपर्क</b> करें">Get in <b>Touch</b> with Us</span></h2>
+        <div class="title-line mx-auto"></div>
+        <p class="section-subtitle mt-3"
+           data-en="Reach us by phone, WhatsApp, or visit us in person. We are available every day and happy to assist you with your order."
+           data-hi="फोन, व्हाट्सएप द्वारा या व्यक्तिगत रूप से आकर हम तक पहुँचें। हम हर दिन उपलब्ध हैं और आपके ऑर्डर में सहायता करने के लिए खुश हैं।">
+          Reach us by phone, WhatsApp, or visit us in person. We are available every day and happy to assist you with your order.
+        </p>
+      </div>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-lg-5 col-md-6 fade-up">
+        <div class="contact-card">
+          <h5 class="mb-4 contact-card-title"><i class="bi bi-person-circle me-2"></i>Mohd Huzaif</h5>
+          <div class="contact-info-item">
+            <div class="contact-icon-box"><i class="bi bi-whatsapp"></i></div>
+            <div>
+              <div class="contact-label" data-en="WhatsApp" data-hi="व्हाट्सएप">WhatsApp</div>
+              <div class="contact-value"><a href="https://wa.me/917738684112">+91 77386 84112</a></div>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-icon-box icon-orange"><i class="bi bi-telephone-fill"></i></div>
+            <div>
+              <div class="contact-label" data-en="Phone" data-hi="फोन">Phone</div>
+              <div class="contact-value"><a href="tel:+917738684112">+91 77386 84112</a></div>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-icon-box icon-blue"><i class="bi bi-clock-fill"></i></div>
+            <div>
+              <div class="contact-label" data-en="Business Hours" data-hi="व्यापार के घंटे">Business Hours</div>
+              <div class="contact-value" data-en="Monday – Sunday: 7:00 AM – 9:00 PM" data-hi="सोमवार – रविवार: सुबह 7:00 – रात 9:00">Monday – Sunday: 7:00 AM – 9:00 PM</div>
+            </div>
+          </div>
+          <a href="https://wa.me/917738684112?text=Hello!%20I%20would%20like%20to%20place%20an%20order." target="_blank" class="btn-primary-custom w-100 justify-content-center mt-3">
+            <i class="bi bi-whatsapp"></i>
+            <span data-en="Message on WhatsApp" data-hi="व्हाट्सएप पर संदेश करें">Message on WhatsApp</span>
+          </a>
+        </div>
+      </div>
+      <div class="col-lg-5 col-md-6 fade-up">
+        <div class="contact-card">
+          <h5 class="mb-4 contact-card-title"><i class="bi bi-person-circle me-2"></i>Harun Ahmad</h5>
+          <div class="contact-info-item">
+            <div class="contact-icon-box icon-orange"><i class="bi bi-telephone-fill"></i></div>
+            <div>
+              <div class="contact-label" data-en="Phone" data-hi="फोन">Phone</div>
+              <div class="contact-value"><a href="tel:+918090861085">+91 80908 61085</a></div>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-icon-box icon-red"><i class="bi bi-geo-alt-fill"></i></div>
+            <div>
+              <div class="contact-label" data-en="Address" data-hi="पता">Address</div>
+              <div class="contact-value" data-en="Sakadha, Murtganj, Kosambi, Uttar Pradesh" data-hi="सकाढ़ा, मूरतगंज, कौशांबी, उत्तर प्रदेश">Sakadha, Murtganj, Kosambi, Uttar Pradesh</div>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-icon-box icon-purple"><i class="bi bi-shield-check-fill"></i></div>
+            <div>
+              <div class="contact-label" data-en="License Number" data-hi="लाइसेंस नंबर">License Number</div>
+              <div class="contact-value">UP-46-0010474</div>
+            </div>
+          </div>
+          <a href="tel:+918090861085" class="btn-outline-custom w-100 justify-content-center mt-3">
+            <i class="bi bi-telephone-fill"></i>
+            <span data-en="Call Harun Ahmad" data-hi="हारून अहमद को कॉल करें">Call Harun Ahmad</span>
+          </a>
+        </div>
+      </div>
+      <div class="col-lg-10 fade-up">
+        <div class="contact-card text-center" style="padding:30px;">
+          <h5 class="contact-card-title mb-3">
+            <i class="bi bi-info-circle me-2"></i>
+            <span data-en="Business Information" data-hi="व्यवसाय जानकारी">Business Information</span>
+          </h5>
+          <div class="row g-3 justify-content-center">
+            <div class="col-md-4">
+              <div class="license-badge">
+                <i class="bi bi-patch-check-fill"></i>
+                <span data-en="Licensed &amp; Verified Supplier" data-hi="लाइसेंस प्राप्त और सत्यापित">Licensed &amp; Verified Supplier</span>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="license-badge license-orange">
+                <i class="bi bi-sun-fill"></i>
+                <span data-en="Open 7 Days: 7AM – 9PM" data-hi="सप्ताह में 7 दिन: सुबह 7 – रात 9">Open 7 Days: 7AM – 9PM</span>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="license-badge license-green">
+                <i class="bi bi-truck"></i>
+                <span data-en="Free Delivery in Kosambi" data-hi="कौशांबी में मुफ़्त डिलीवरी">Free Delivery in Kosambi</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <div class="d-flex align-items-center gap-3 mb-3">
+          <svg width="50" height="50" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="50" cy="50" r="48" fill="#2d7a3a"/>
+            <text x="50" y="58" font-family="Georgia,serif" font-size="34" font-weight="900" fill="white" text-anchor="middle" dominant-baseline="middle"><tspan fill="white">M</tspan><tspan fill="#f9ca24">H</tspan></text>
+          </svg>
+          <div>
+            <div class="footer-brand">M.H. Fruits &amp; Vegetables</div>
+            <div class="footer-sub">Supplier | Sakadha, Murtganj, Kosambi</div>
+          </div>
+        </div>
+        <p class="footer-desc"
+           data-en="Premium fresh fruits and vegetables at the best prices, sourced directly from Kashmir orchards and local farms. Trusted by hundreds of families across Kosambi, Uttar Pradesh."
+           data-hi="सर्वोत्तम मूल्य पर प्रीमियम ताज़े फल और सब्ज़ियाँ, कश्मीर के बगीचों और स्थानीय खेतों से सीधे। कौशांबी, उत्तर प्रदेश में सैकड़ों परिवारों द्वारा विश्वसनीय।">
+          Premium fresh fruits and vegetables at the best prices, sourced directly from Kashmir orchards and local farms. Trusted by hundreds of families across Kosambi, Uttar Pradesh.
+        </p>
+      </div>
+      <div class="col-lg-3">
+        <h6 class="footer-heading" data-en="Quick Links" data-hi="त्वरित लिंक">Quick Links</h6>
+        <ul class="list-unstyled footer-links">
+          <li><a href="#home"     data-en="🏠 Home"     data-hi="🏠 होम">🏠 Home</a></li>
+          <li><a href="#products" data-en="🍎 Products"  data-hi="🍎 उत्पाद">🍎 Products</a></li>
+          <li><a href="#gallery"  data-en="📷 Gallery"   data-hi="📷 गैलरी">📷 Gallery</a></li>
+          <li><a href="#about"    data-en="ℹ️ About"     data-hi="ℹ️ हमारे बारे में">ℹ️ About</a></li>
+          <li><a href="#contact"  data-en="📞 Contact"   data-hi="📞 संपर्क">📞 Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <h6 class="footer-heading" data-en="Contact Information" data-hi="संपर्क जानकारी">Contact Information</h6>
+        <div class="footer-contact-list">
+          <p>📍 <span data-en="Sakadha, Murtganj, Kosambi (UP)" data-hi="सकाढ़ा, मूरतगंज, कौशांबी (UP)">Sakadha, Murtganj, Kosambi (UP)</span></p>
+          <p>📱 <a href="https://wa.me/917738684112">+91 77386 84112</a> (Mohd Huzaif)</p>
+          <p>📞 <a href="tel:+918090861085">+91 80908 61085</a> (Harun Ahmad)</p>
+          <p>✅ <span data-en="License: UP-46-0010474" data-hi="लाइसेंस: UP-46-0010474">License: UP-46-0010474</span></p>
+        </div>
+      </div>
+    </div>
+    <hr class="footer-divider mt-4"/>
+    <div class="footer-bottom text-center py-3">
+      <span data-en="© 2025 M.H. Fruits &amp; Vegetables Supplier. All Rights Reserved." data-hi="© 2025 M.H. Fruits &amp; Vegetables Supplier. सर्वाधिकार सुरक्षित।">
+        © 2025 <span class="text-success">M.H. Fruits &amp; Vegetables Supplier</span>. All Rights Reserved.
+      </span>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp Float Button -->
+<a href="https://wa.me/917738684112?text=Hello!%20I%20would%20like%20to%20place%20an%20order." class="whatsapp-float" target="_blank" title="Order on WhatsApp">
+  <i class="bi bi-whatsapp"></i>
+</a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
